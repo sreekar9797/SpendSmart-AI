@@ -1,0 +1,43 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Private financial database
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Backup files
+app_backup.py
+app_*backup.py
+*.bak
+
+# Secrets and credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
+.idea/
+
+# Generated financial reports
+SpendSmart_Report_*.csv
+SpendSmart_Report_*.xlsx
+SpendSmart_Report_*.pdf
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

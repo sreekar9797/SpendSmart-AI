@@ -1,0 +1,91 @@
+description,category
+Chicken biryani,Food
+Morning breakfast,Food
+Lunch at restaurant,Food
+Dinner at hotel,Food
+Coffee and snacks,Food
+Pizza order,Food
+Vegetable groceries,Food
+Milk and bread,Food
+Swiggy food order,Food
+Zomato meal,Food
+Petrol refill,Travel
+Bus ticket,Travel
+Train reservation,Travel
+Auto fare,Travel
+Uber ride,Travel
+Ola cab,Travel
+Flight ticket,Travel
+Metro recharge,Travel
+Diesel fuel,Travel
+Taxi booking,Travel
+Amazon shoes,Shopping
+New shirt,Shopping
+Flipkart order,Shopping
+Mobile phone purchase,Shopping
+New jeans,Shopping
+Wrist watch,Shopping
+Laptop purchase,Shopping
+Clothing purchase,Shopping
+New headphones,Shopping
+Shopping mall purchase,Shopping
+House rent,Rent
+Monthly room rent,Rent
+Apartment rent,Rent
+Hostel room rent,Rent
+Flat rental payment,Rent
+House rental payment,Rent
+Office space rent,Rent
+Room rental charges,Rent
+Monthly accommodation rent,Rent
+Residential property rent,Rent
+Electricity bill,Bills
+Water bill,Bills
+Internet bill,Bills
+Mobile recharge,Bills
+Gas cylinder bill,Bills
+Broadband payment,Bills
+Telephone bill,Bills
+WiFi subscription,Bills
+Postpaid mobile bill,Bills
+Utility payment,Bills
+College fees,Education
+School tuition fees,Education
+Online course,Education
+Programming course,Education
+Textbook purchase,Education
+Exam registration fees,Education
+Computer training fees,Education
+Educational workshop,Education
+University admission fees,Education
+Coaching class fees,Education
+Doctor consultation,Healthcare
+Hospital bill,Healthcare
+Medical checkup,Healthcare
+Medicine purchase,Healthcare
+Pharmacy payment,Healthcare
+Dental treatment,Healthcare
+Blood test,Healthcare
+Health insurance premium,Healthcare
+Eye examination,Healthcare
+Medical laboratory test,Healthcare
+Movie ticket,Entertainment
+Netflix subscription,Entertainment
+Music concert,Entertainment
+Video game purchase,Entertainment
+Cinema booking,Entertainment
+Amusement park ticket,Entertainment
+Spotify subscription,Entertainment
+Cricket match ticket,Entertainment
+Comedy show ticket,Entertainment
+Gaming subscription,Entertainment
+Charity donation,Others
+Birthday gift,Others
+Courier charges,Others
+Bank service charge,Others
+Document printing,Others
+Passport application,Others
+Legal service fee,Others
+Key duplication,Others
+Laundry service,Others
+Miscellaneous payment,Others
