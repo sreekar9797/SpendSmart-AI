@@ -158,7 +158,7 @@ The application creates a local SQLite database automatically.
 
 ## 👨‍💻 Developer
 
-**YOUR NAME**
+**VANGIMALLA SREEKAR**
 
 B.Tech – Computer Science and Engineering (Artificial Intelligence)
 
