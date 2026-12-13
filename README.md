@@ -5,6 +5,13 @@
 SpendSmart AI is a Machine Learning-powered personal finance management application designed to help users track expenses, manage budgets, analyze spending patterns and estimate future monthly expenses.
 
 The application combines Natural Language Processing, Machine Learning, interactive data visualization and database management in a single platform.
+## 🚀 Live Demo
+
+[Launch SpendSmart AI](https://spendsmart-ai-njpo2ts6vyad2k72cpcgrx.streamlit.app/)
+
+[View Source Code](https://github.com/sreekar9797/SpendSmart-AI)
+
+Note: This application is intended for demonstration purposes. Please use sample financial data.
 
 ## 🚀 Features
 
